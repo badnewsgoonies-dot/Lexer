@@ -1,0 +1,21 @@
+{
+  "commands": [
+    "pnpm build",
+    "pnpm test",
+    "grep -q 'enum TokenType' src/shared/tokens.ts",
+    "grep -qE 'interface.*Node|type.*Node' src/shared/ast.ts",
+    "grep -qE 'class Lexer|function.*tokenize|function.*lex' src/lang/lexer.ts",
+    "grep -qE 'class Parser|function.*parse' src/lang/parser.ts",
+    "grep -qE 'class Interpreter|function.*interpret' src/lang/interpreter.ts",
+    "grep -qE 'class Environment|interface Environment' src/lang/environment.ts",
+    "ls src/lang/stdlib/math.ts src/lang/stdlib/string.ts src/lang/stdlib/array.ts >/dev/null 2>&1",
+    "grep -qE 'format|formatSource' src/tools/formatter.ts",
+    "grep -qE 'lint|analyze' src/tools/linter.ts",
+    "grep -qE 'runTests|TestRunner' src/tools/test-runner.ts",
+    "grep -qE 'bundle|resolve' src/tools/bundler.ts",
+    "grep -qE 'generate|DocGen' src/tools/doc-gen.ts",
+    "ls src/__tests__/lexer.test.ts src/__tests__/parser.test.ts src/__tests__/interpreter.test.ts >/dev/null 2>&1",
+    "ls src/__tests__/formatter.test.ts src/__tests__/linter.test.ts src/__tests__/test-runner.test.ts >/dev/null 2>&1",
+    "ls src/__tests__/integration.test.ts >/dev/null 2>&1"
+  ]
+}

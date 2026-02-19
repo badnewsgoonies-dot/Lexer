@@ -1,0 +1,20 @@
+{
+  "name": "rune-lang",
+  "version": "1.0.0",
+  "description": "Rune - A complete scripting language and toolchain",
+  "type": "module",
+  "main": "dist/main.js",
+  "bin": {
+    "rune": "dist/tools/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "dev": "tsc --watch",
+    "repl": "node dist/tools/repl.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0"
+  }
+}
